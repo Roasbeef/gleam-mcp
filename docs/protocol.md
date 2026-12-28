@@ -113,7 +113,7 @@ before admission:
 | Dependency | Version | Exact Git commit |
 | --- | --- | --- |
 | [Glisten](https://github.com/Roasbeef/glisten/pull/1) | `9.0.1` | `3eb785919be0736da0a20732a56275dce0132327` |
-| [Mist](https://github.com/Roasbeef/mist/pull/3) | `6.0.3` | `28b43178ff57bfb619c64b8c3544831646d5fdb9` |
+| [Mist](https://github.com/Roasbeef/mist/pull/4) | `6.0.3` | `dfa40598ad0e6982967879f669e5ca5606d0242b` |
 
 Mist also retains the [framing fix](https://github.com/Roasbeef/mist/pull/2)
 that rejects ambiguous length fields before request dispatch. Glisten's

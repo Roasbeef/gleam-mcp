@@ -33,8 +33,11 @@ own exit status was zero. The gate used the public Git dependencies recorded
 in the manifest and lock; no local dependency override was needed.
 
 Glisten is pinned to `3eb785919be0736da0a20732a56275dce0132327` and Mist to
-`28b43178ff57bfb619c64b8c3544831646d5fdb9`. Both register factories before
-admitting the work those factories own. Mist's
+`dfa40598ad0e6982967879f669e5ca5606d0242b`. Both register factories before
+admitting the work those factories own. The Mist pin also gives the date
+clock, which is Mist's application start module, ten seconds to initialise
+([PR #4](https://github.com/Roasbeef/mist/pull/4)): at half a second a loaded
+host failed to boot. Mist's
 [startup PR #3](https://github.com/Roasbeef/mist/pull/3) retains the earlier
 framing fix and passed unit and native CI in
 [run 36764236673](https://github.com/Roasbeef/mist/actions/runs/36764236673).
